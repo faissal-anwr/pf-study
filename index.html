@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مذاكرة أساسيات البرمجة</title>
+<link rel="stylesheet" href="assets/app.css">
+<script>
+  // يطبّق الثيم المحفوظ قبل الرسم حتى لا تومض الصفحة
+  try{var s=JSON.parse(localStorage.getItem('pfstudy')||'{}');if(s.theme==='dark')document.documentElement.classList.add('dark');if(s.fs)document.documentElement.style.setProperty('--fs',s.fs);}catch(e){}
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><span class="logo">{ }</span><span class="bt">مذاكرة أساسيات البرمجة<small>Programming Fundamentals (Java) · 211CSS-4</small></span></a>
+  <nav class="tabs" id="tabs"></nav>
+  <div class="tools">
+    <button class="tool" id="bSearch" title="بحث (/)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>بحث</span></button>
+    <div class="seg" id="langSeg" title="لغة نص السلايد (T)">
+      <button data-l="en">EN</button><button data-l="ar">عربي</button><button data-l="both">الاثنين</button>
+    </div>
+    <button class="tool" id="bImp" title="إظهار المهم فقط"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span>المهم فقط</span></button>
+    <button class="tool icon" id="bFont" title="حجم الخط"><span class="fz">A<small>A</small></span></button>
+    <button class="tool icon" id="bTheme" title="ليلي / نهاري"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg></button>
+  </div>
+</header>
+<div class="wrap">
+  <aside class="side" id="side"></aside>
+  <main class="main" id="main"></main>
+</div>
+<div class="lb" id="lb"><img alt=""></div>
+<div class="sr" id="sr">
+  <div class="srbox">
+    <input id="srq" type="search" placeholder="ابحث بالعربي أو بالإنجليزي… مثل: Algorithm أو حلقة" autocomplete="off">
+    <div class="srres" id="srres"></div>
+  </div>
+</div>
+<script src="assets/core.js"></script>
+<script src="data/c1.js"></script>
+<script src="data/c11.js"></script>
+<script src="data/c2.js"></script>
+<script src="data/c3.js"></script>
+<script src="data/c3b.js"></script>
+<script src="data/c4.js"></script>
+<script src="data/c6.js"></script>
+<script src="data/c6b.js"></script>
+<script src="data/c7.js"></script>
+<script src="data/c8.js"></script>
+<script src="data/extra.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
